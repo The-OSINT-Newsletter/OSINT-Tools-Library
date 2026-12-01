@@ -8,7 +8,7 @@ description: >-
 
 | **Reverse Image Location** | **Quick Overview**                                                                                                                                            |
 | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| URL                        | [https://reverseimagelocation.com/](https://reverseimagelocation.com/)                                                                                        |
+| URL                        | [https://geosolver.app/](https://geosolver.app/)                                                                                        |
 | What it does               | Analyses visible evidence in an image and produces location hypotheses for OSINT verification and geography research.                                         |
 | How to use it              | Upload a photo, review the clue-by-clue reasoning, then verify likely locations with maps, satellite imagery, reverse image search, and independent evidence. |
 | Cost                       | Partially free; paid access is available for fuller usage.                                                                                                    |
@@ -111,7 +111,7 @@ The [company was founded in 2025](https://www.f6s.com/company/reverse-image-loca
 
 #### Sources
 
-[https://reverseimagelocation.com/](https://reverseimagelocation.com/) [https://reverseimagelocation.com/tools/reverse-image-search-location](https://reverseimagelocation.com/tools/reverse-image-search-location)
+[https://geosolver.app/](https://geosolver.app/) [https://geosolver.app/tools/reverse-image-search-location](https://geosolver.app/tools/reverse-image-search-location)
 
 [https://reverseimagelocation.com/tools/find-photo-location](https://reverseimagelocation.com/tools/find-photo-location)
 
