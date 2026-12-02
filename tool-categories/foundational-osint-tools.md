@@ -32,3 +32,6 @@ Foundational OSINT tools support tasks such as search, archiving, data analysis 
 | Search Files                  | [Find out more](../osint-tools/search-files.md)                  |
 | Geohack                       | [Find out more](../osint-tools/geohack.md)                       |
 | Octoparse                     | [Find out more](../osint-tools/octoparse.md)                     |
+| Who Are You                   | [Find out more](../osint-tools/who-are-you.md)                   |
+| Heystacks                     | [Find out more](../osint-tools/heystacks.md)                     |
+| Impersonal.me                 | [Find out more](../osint-tools/impersonal.me.md)                 |

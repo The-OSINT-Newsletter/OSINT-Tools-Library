@@ -15,3 +15,4 @@ Blockchain Intelligence & Cryptocurrency OSINT focuses on analyzing public block
 | Crypto Licensing Jurisdictions | [Find out more](../osint-tools/crypto-licensing-jurisdictions.md) |
 | FreezeRadar                    | [Find out more](../osint-tools/freezeradar.md)                    |
 | Blockchair                     | [Find out more](../osint-tools/blockchair.md)                     |
+| USDT Checker                   | [Find out more](../osint-tools/usdt-checker.md)                   |

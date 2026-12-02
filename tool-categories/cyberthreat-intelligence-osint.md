@@ -35,3 +35,5 @@ Cyber Threat Intelligence OSINT focuses on collecting and analysing publicly ava
 | WhoisFreaks                  | [Find out more](../osint-tools/whoisfreaks.md)                  |
 | BBB Scam Tracker             | [Find out more](../osint-tools/bbb-scam-tracker.md)             |
 | Peekray                      | [Find out more](../osint-tools/peekray.md)                      |
+| Cloudflare Radar             | [Find out more](../osint-tools/cloudflare-radar.md)             |
+| Chromium Code Search         | [Find out more](../osint-tools/chromium-code-search.md)         |

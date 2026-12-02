@@ -35,3 +35,6 @@ Public Records OSINT focuses on gathering information from Government and offici
 | SanctionsKit                                      | [Find out more](../osint-tools/sanctionskit.md)                       |
 | BRB Public Records                                | [Find out more](../osint-tools/brb-public-records.md)                 |
 | ITC Trade Map                                     | [Find out more](../osint-tools/itc-trade-map.md)                      |
+| FEILookup                                         | [Find out more](../osint-tools/feilookup.md)                          |
+| Capitol Bids                                      | [Find out more](../osint-tools/capitol-bids.md)                       |
+| Statsnet                                          | [Find out more](../osint-tools/statsnet.md)                           |
