@@ -34,3 +34,4 @@ Public Records OSINT focuses on gathering information from Government and offici
 | HullCipher                                        | [Find out more](../osint-tools/hullcipher.md)                         |
 | SanctionsKit                                      | [Find out more](../osint-tools/sanctionskit.md)                       |
 | BRB Public Records                                | [Find out more](../osint-tools/brb-public-records.md)                 |
+| ITC Trade Map                                     | [Find out more](../osint-tools/itc-trade-map.md)                      |

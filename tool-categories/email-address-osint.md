@@ -22,3 +22,5 @@ Email OSINT focuses on investigating email addresses to uncover associated accou
 | Email Checker               | [Find out more](../osint-tools/email-checker.md)               |
 | Postcard TUI                | [Find out more](../osint-tools/postcard-tui.md)                |
 | SpiderFoot.tools            | [Find out more](../osint-tools/spiderfoot.tools.md)            |
+| Email Header Analyzer       | [Find out more](../osint-tools/email-header-analyzer.md)       |
+| Discover Profile            | [Find out more](../osint-tools/discover-profile.md)            |

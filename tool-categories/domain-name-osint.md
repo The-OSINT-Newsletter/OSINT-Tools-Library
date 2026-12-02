@@ -24,3 +24,6 @@ Domain Name OSINT focuses on researching websites and their domain registrations
 | Karma Domains          | [Find out more](../osint-tools/karma-domains.md)          |
 | NerdyData              | [Find out more](../osint-tools/nerdydata.md)              |
 | BuiltWith              | [Find out more](../osint-tools/builtwith.md)              |
+| WhosiFreaks            | [Find out more](../osint-tools/whoisfreaks.md)            |
+| Namechk                | [Find out more](../osint-tools/namechk.md)                |
+| AnalyzeID              | [Find out more](../osint-tools/analyze-id.md)             |

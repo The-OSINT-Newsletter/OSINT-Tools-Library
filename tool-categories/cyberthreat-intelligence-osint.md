@@ -32,3 +32,6 @@ Cyber Threat Intelligence OSINT focuses on collecting and analysing publicly ava
 | Whattoblock                  | [Find out more](../osint-tools/whattoblock.md)                  |
 | LOLBAS                       | [Find out more](../osint-tools/lolbas.md)                       |
 | Malware Bazaar               | [Find out more](../osint-tools/malware-bazaar.md)               |
+| WhoisFreaks                  | [Find out more](../osint-tools/whoisfreaks.md)                  |
+| BBB Scam Tracker             | [Find out more](../osint-tools/bbb-scam-tracker.md)             |
+| Peekray                      | [Find out more](../osint-tools/peekray.md)                      |

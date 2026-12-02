@@ -19,4 +19,5 @@
 | TTAnon                 | [Find out more](../../osint-tools/ttanon.md)                 |
 | LurkAPI                | [Find out more](../../osint-tools/lurkapi.md)                |
 | MyRecon                | [Find out more](../../osint-tools/myrecon.md)                |
+| Discord Bee            | [Find out more](../../osint-tools/discord-bee.md)            |
 

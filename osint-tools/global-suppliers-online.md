@@ -6,6 +6,8 @@ description: >-
 
 # Global Suppliers Online
 
+**Update:** As of 16 November 2026, the site currently doesn't support a secure connection.&#x20;
+
 | **Global Suppliers Online** | **Quick Overview**                                                                                                    |
 | --------------------------- | --------------------------------------------------------------------------------------------------------------------- |
 | URL                         | [https://www.globalsuppliersonline.com/](https://www.globalsuppliersonline.com/)                                      |

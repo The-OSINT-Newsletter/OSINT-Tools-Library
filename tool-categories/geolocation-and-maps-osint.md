@@ -32,4 +32,7 @@ Geolocation & Maps OSINT focuses on identifying locations and analyzing geograph
 | UCDP                            | [Find out more](../osint-tools/ucdp.md)                            |
 | Geohack                         | [Find out more](../osint-tools/geohack.md)                         |
 | Geoseer                         | [Find out more](../osint-tools/geoseer.md)                         |
+| NASA Worldview                  | [Find out more](../osint-tools/nasa-worldview.md)                  |
+| PeakFinder                      | [Find out more](../osint-tools/peakfinder.md)                      |
+| Flock Locations                 | [Find out more](../osint-tools/flock-locations.md)                 |
 

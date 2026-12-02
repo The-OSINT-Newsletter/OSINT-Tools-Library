@@ -62,25 +62,62 @@ You can [view the privacy policy here](https://namechk.com/privacy-policy/) whic
 
 ### Use in Reporting
 
-<br>
+Namechk is useful for:
 
+* Conducting preliminary username and alias searches across multiple social-media platforms.
+* Identifying platforms where a particular username appears to be registered or unavailable.
+* Developing leads for further investigation into an individual's possible online presence.
+* Comparing the same username across different social networks and online services.
+* Identifying possible connections between online aliases and publicly accessible profiles.
+* Supporting investigations into impersonation, duplicate usernames and potential account misuse.
+* Checking whether a username is associated with matching domain-name registrations.
+* Developing alternative username variations for further OSINT searches.
+* Supporting digital-footprint research and the identification of potential online accounts.
 
+The platform has been included in Bellingcat's Online Investigation Toolkit and the Indian Bureau of Police Research & Development's Manual on Social Media Intelligence for Law Enforcement Agencies. It has also appeared in OSINT training and investigative discussions as a username and domain availability checker.&#x20;
+
+| **Capabilities**                                                                 | **Limitations**                                                                                                                 |
+| -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| Checks usernames across more than 90 social-media accounts and online platforms. | An unavailable username does not prove that a publicly accessible account exists.                                               |
+| Checks matching domain names across more than 30 domain options.                 | Domain availability does not establish ownership, control or the identity of a registrant.                                      |
+| Displays results in a single interface using visual availability indicators.     | Results may be inaccurate, outdated or affected by platform restrictions and reserved usernames.                                |
+| Provides username and domain-name generators for exploring alternative names.    | It does not establish whether accounts using the same username belong to the same person.                                       |
+| Links users to relevant platforms and domain registrars for further checks.      | It does not provide comprehensive profile information, account activity, historical usernames or verified identity information. |
 
 ### Summary
 
+Namechk is a free username and domain availability checker that can also support preliminary OSINT research. Its main investigative value is helping identify where a particular username may already be registered and providing a starting point for further account research.
 
+It’s particularly useful during the early stages of a username investigation, but its results should be treated as leads rather than confirmed account matches.
 
 ### Ownership
 
-
-
-
+Namechk was originally created by David Goose and Jeremy Woertink and is owned and operated by Wired Rhino Inc, a company identified in its [Terms of Use](https://namechk.com/terms-of-use/) as being incorporated in Nevada, United States.
 
 ### Ethical Considerations
 
-
+* Treat unavailable usernames as investigative leads, not proof that a particular person owns an account.
+* Remember that unrelated people may use the same username across different platforms.
+* Check whether an account is private, suspended, inactive or reserved before drawing conclusions.
+* Avoid publishing personal information or linking accounts to an individual without sufficient supporting evidence.
+* Be mindful that submitted search terms and website activity may be processed by the service or its third-party providers.
 
 ### Related Tools:
 
+* Sherlock
+* [WhatsMyName](whatsmyname.md)
+* Maigret
+* Instant Username Search
+* Holehe
+
 #### Sources
 
+[https://namechk.com/](https://namechk.com/)&#x20;
+
+[https://namechk.com/about/](https://namechk.com/about/)&#x20;
+
+[https://namechk.com/terms-of-use/](https://namechk.com/terms-of-use/)&#x20;
+
+[https://namechk.com/privacy-policy/](https://namechk.com/privacy-policy/)&#x20;
+
+[https://en.wikipedia.org/wiki/Namechk](https://en.wikipedia.org/wiki/Namechk)

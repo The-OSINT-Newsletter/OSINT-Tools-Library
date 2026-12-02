@@ -7,6 +7,8 @@ description: >-
 
 # ScamDB
 
+**UPDATE: As of 16 November 2026, the site is currently inaccessible.**
+
 | **ScamDB**       | **Quick Overview**                                                                                                           |
 | ---------------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | URL              | [https://www.scamdb.net/](https://www.scamdb.net/)                                                                           |

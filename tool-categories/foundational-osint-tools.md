@@ -31,3 +31,4 @@ Foundational OSINT tools support tasks such as search, archiving, data analysis 
 | Fake Name Generator           | [Find out more](../osint-tools/fake-name-generator.md)           |
 | Search Files                  | [Find out more](../osint-tools/search-files.md)                  |
 | Geohack                       | [Find out more](../osint-tools/geohack.md)                       |
+| Octoparse                     | [Find out more](../osint-tools/octoparse.md)                     |
