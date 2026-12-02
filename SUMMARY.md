@@ -264,6 +264,7 @@
   * [Aeroleads](osint-tools/aeroleads.md)
   * [Corp Watch](osint-tools/corp-watch.md)
   * [OpenCorporates](osint-tools/opencorporates.md)
+  * [Fylings](osint-tools/fylings.md)
   * [GrayhatWarfare](osint-tools/grayhatwarfare.md)
   * [Bitcoin Whoswho](osint-tools/bitcoin-whoswho.md)
   * [Jimpl](osint-tools/jimpl.md)
