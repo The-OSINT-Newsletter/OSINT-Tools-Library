@@ -36,6 +36,7 @@
   * [Public Media OSINT](tool-categories/public-media-osint.md)
 * [OSINT Tools](osint-tools/README.md)
   * [Tool Template](osint-tools/tool-template.md)
+  * [Aetheria](osint-tools/aetheria.md)
   * [FEILookup](osint-tools/feilookup.md)
   * [USDT Checker](osint-tools/usdt-checker.md)
   * [Capitol Bids](osint-tools/capitol-bids.md)
