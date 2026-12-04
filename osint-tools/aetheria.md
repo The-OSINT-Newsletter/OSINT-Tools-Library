@@ -9,7 +9,7 @@ description: >-
 
 | **Aetheria**     | **Quick Overview**                                                                                                                                                                    |
 | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| URL              | [https://aetheria.tools/](https://aetheria.tools/)                                                                                                                                    |
+| URL              | [https://aetheria.tools/r/find](https://aetheria.tools/r/find)                                                                                                                        |
 | What it does     | A hosted AI analyst ("Aether") that takes a name, username, email, phone number, domain, IP address or photo, runs the relevant lookups across 382 modules and writes a sourced report. |
 | How to use it    | Sign in, start a case and paste what you have. The analyst proposes a plan and the modules it needs before spending credit, then builds a link graph and a written report.            |
 | Cost             | Paid. Starter €29/month, Pro €99/month, Team €200/month. Each plan includes analyst tokens and module credit.                                                                         |
