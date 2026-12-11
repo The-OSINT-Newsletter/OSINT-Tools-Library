@@ -2,11 +2,11 @@
 description: 'Tool Description: A digital footprint checker and public username search tool.'
 ---
 
-# MyRecon
+# MyOSINT (formerly MyRecon)
 
 | **MyRecon**      | **Quick Overview**                                                                                                                |
 | ---------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| URL              | [https://www.myrecon.xyz/](https://www.myrecon.xyz/)                                                                              |
+| URL              | [https://www.myosintapp.com/](https://www.myosintapp.com/)                                                                              |
 | What it does     | Collects public username leads and domain/DNS/IP context in a CLI and web interface.                                              |
 | How to use it    | Run the source-pinned review kit or try a guest web lookup. Verify matches at the original source.                                |
 | Cost             | Partially Free.                                                                                                                   |
@@ -36,6 +36,8 @@ For web:
 **2.  Press ‘ Investigate’ and view results. (Only 2 free profiles available without sign in).  Review and verify findings.**&#x20;
 
 **Note:** The links returned here were broken which may be indicative of the accounts either not existing or incorrect links.
+
+The developer also provides a [saved GitLab HTTP-status comparison and source CSV](https://www.myosintapp.com/research/#http-status), so reviewers can reproduce the recorded verdicts without running a live lookup.
 
 <img src="../.gitbook/assets/unknown (849).png" alt="" height="565" width="602">
 
@@ -122,14 +124,14 @@ The operator's principal place of business is listed as Gurugram, India.
 
 #### Sources
 
-[https://www.myrecon.xyz/](https://www.myrecon.xyz/)&#x20;
+[https://www.myosintapp.com/](https://www.myosintapp.com/)&#x20;
 
 [https://github.com/4ryanwalia/Myrecon](https://github.com/4ryanwalia/Myrecon)&#x20;
 
 [https://github.com/4ryanwalia/Myrecon/blob/97f976bd120488c7ddd26ce444b88f7931a31ed1/docs/review-kit/README.md](https://github.com/4ryanwalia/Myrecon/blob/97f976bd120488c7ddd26ce444b88f7931a31ed1/docs/review-kit/README.md)&#x20;
 
-[https://www.myrecon.xyz/privacy.html](https://www.myrecon.xyz/privacy.html)&#x20;
+[https://www.myosintapp.com/privacy.html](https://www.myosintapp.com/privacy.html)&#x20;
 
-[https://www.myrecon.xyz/cookies.html](https://www.myrecon.xyz/cookies.html)  <br>
+[https://www.myosintapp.com/cookies.html](https://www.myosintapp.com/cookies.html)  <br>
 
 _With thanks to Aryan Walia for submitting this tool the OSINT Tool Library._
