@@ -445,4 +445,5 @@
   * [Shodan](osint-tools/shodan.md)
   * [Dune](osint-tools/dune.md)
   * [Filmot](osint-tools/filmot.md)
+  * [Proofile](osint-tools/proofile.md)
 * [Submission Guide](submission-guide.md)
