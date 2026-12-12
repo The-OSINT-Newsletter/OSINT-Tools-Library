@@ -31,4 +31,5 @@ People OSINT focuses on finding and learning about individuals using publicly av
 | Buzzglobe                   | [Find out more](../osint-tools/buzzglobe.md)                   |
 | Recordwell                  | [Find out more](../osint-tools/recordwell.md)                  |
 | DeepSearch                  | [Find out more](../osint-tools/deepsearch.md)                  |
+| Proofile                    | [Find out more](../osint-tools/proofile.md)                    |
 
