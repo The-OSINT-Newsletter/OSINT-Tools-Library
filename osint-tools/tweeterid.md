@@ -90,7 +90,7 @@ Not clearly disclosed. Historical website metadata identifies Jared Feldman and 
 
 ### Related Tools:
 
-* [Twitter Viewer](twitter-viewer.md)
+* [Twitter Viewer](/broken/pages/a7TSzSU0OBPhYuYwrYNZ)
 * [Sotwe](sotwe.md)
 * [Nitter](nitter.md)
 

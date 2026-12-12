@@ -30,3 +30,6 @@ Transport OSINT focuses on gathering information about vehicles, shipping, aircr
 | Airnav                      | [Find out more](../osint-tools/airnav.md)                      |
 | Equasis                     | [Find out more](../osint-tools/equasis.md)                     |
 | VesselFinder                | [Find out more](../osint-tools/vesselfinder.md)                |
+| PenguinRadar                | [Find out more](../osint-tools/penguinradar.md)                |
+| RailCam (UK)                | [Find out more](../osint-tools/railcam-uk.md)                  |
+| BoatInfoWorld               | [Find out more](../osint-tools/boatinfoworld.md)               |

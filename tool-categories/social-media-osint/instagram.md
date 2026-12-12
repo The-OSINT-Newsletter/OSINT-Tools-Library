@@ -9,4 +9,5 @@
 | ExportGram                              | [Find out more](../../osint-tools/exportgram.md)                              |
 | IGDataHub                               | [Find out more](../../osint-tools/igdatahub.md)                               |
 | AnalyzeInsta Instagram Profile Analyzer | [Find out more](../../osint-tools/analyzeinsta-instagram-profile-analyzer.md) |
+| PenguinRadar                            | [Find out more](../../osint-tools/penguinradar.md)                            |
 

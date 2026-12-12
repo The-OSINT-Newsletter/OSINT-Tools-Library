@@ -20,4 +20,5 @@
 | LurkAPI                | [Find out more](../../osint-tools/lurkapi.md)                |
 | MyRecon                | [Find out more](../../osint-tools/myrecon.md)                |
 | Discord Bee            | [Find out more](../../osint-tools/discord-bee.md)            |
+| OSINT Swarm            | [Find out more](../../osint-tools/osint-swarm.md)            |
 

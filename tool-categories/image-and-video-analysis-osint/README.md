@@ -39,4 +39,5 @@ Image & Video Analysis OSINT focuses on examining photos and videos to uncover d
 | TryFaceSeach                        | [Find out more](../../osint-tools/tryfacesearch.md)                       |
 | Geoseer                             | [Find out more](../../osint-tools/geoseer.md)                             |
 | C2PA Checker                        | [Find out more](../../osint-tools/c2pa-checker.md)                        |
+| LocateLens                          | [Find out more](../../osint-tools/locatelens.md)                          |
 

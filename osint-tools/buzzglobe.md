@@ -103,7 +103,7 @@ Not publicly disclosed.&#x20;
 
 * [Social Searcher](social-searcher.md)
 * [Wayback Machine](wayback-machine.md)
-* [Twitter Viewer](twitter-viewer.md)
+* [Twitter Viewer](/broken/pages/a7TSzSU0OBPhYuYwrYNZ)
 * [Who Posted What?](who-posted-what-facebook-tool.md)
 
 #### Sources

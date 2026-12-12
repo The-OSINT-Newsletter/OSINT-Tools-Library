@@ -6,6 +6,8 @@ description: >-
 
 # AzSky
 
+**IMPORTANT NOTE:** The domain has expired so it currently remains unclear if the platform will be back online.&#x20;
+
 | **AzSky**        | **Quick Overview**                                                                                                                                            |
 | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | URL              | [https://azsky.app/](https://azsky.app/)                                                                                                                      |

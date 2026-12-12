@@ -16,3 +16,4 @@ Blockchain Intelligence & Cryptocurrency OSINT focuses on analyzing public block
 | FreezeRadar                    | [Find out more](../osint-tools/freezeradar.md)                    |
 | Blockchair                     | [Find out more](../osint-tools/blockchair.md)                     |
 | USDT Checker                   | [Find out more](../osint-tools/usdt-checker.md)                   |
+| H1DR4                          | [Find out more](../osint-tools/h1dr4.md)                          |

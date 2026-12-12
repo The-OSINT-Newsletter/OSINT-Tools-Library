@@ -92,7 +92,7 @@ Unofficial third-party service; not affiliated with X (Twitter) or its parent co
 ### Related Tools:
 
 * Nitter&#x20;
-* [Twitter Viewer ](twitter-viewer.md)
+* [Twitter Viewer ](/broken/pages/a7TSzSU0OBPhYuYwrYNZ)
 * TweetDeck&#x20;
 
 #### Sources

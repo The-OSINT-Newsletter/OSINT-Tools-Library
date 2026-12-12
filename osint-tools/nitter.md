@@ -6,6 +6,8 @@ description: >-
 
 # Nitter
 
+**IMPORTANT NOTE:** Site currently offline due to ongoing legal case.
+
 | **Nitter**       | **Quick Overview**                                                                    |
 | ---------------- | ------------------------------------------------------------------------------------- |
 | URL              | [https://nitter.net/](https://nitter.net/)                                            |
@@ -82,7 +84,7 @@ Nitter was created by Github user [Zedeus](https://github.com/zedeus/nitter).
 
 ### Related Tools:
 
-* [Twitter Viewer](twitter-viewer.md)
+* [Twitter Viewer](/broken/pages/a7TSzSU0OBPhYuYwrYNZ)
 * TweetDeck
 * [BirdHunt](birdhunt.md)
 

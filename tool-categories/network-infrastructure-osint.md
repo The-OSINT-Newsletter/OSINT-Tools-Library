@@ -36,3 +36,4 @@ Network & Infrastructure OSINT focuses on discovering, indexing, and analyzing i
 | WhoisFreaks           | [Find out more](../osint-tools/whoisfreaks.md)           |
 | IPGeolocation.io      | [Find out more](../osint-tools/ipgeolocation.io.md)      |
 | Email Header Analyzer | [Find out more](../osint-tools/email-header-analyzer.md) |
+| Globewake             | [Find out more](../osint-tools/globewake.md)             |
