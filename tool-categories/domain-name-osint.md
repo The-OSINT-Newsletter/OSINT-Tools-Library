@@ -27,3 +27,4 @@ Domain Name OSINT focuses on researching websites and their domain registrations
 | WhosiFreaks            | [Find out more](../osint-tools/whoisfreaks.md)            |
 | Namechk                | [Find out more](../osint-tools/namechk.md)                |
 | AnalyzeID              | [Find out more](../osint-tools/analyze-id.md)             |
+| NetAPI                 | [Find out more](../osint-tools/netapi.md)                 |

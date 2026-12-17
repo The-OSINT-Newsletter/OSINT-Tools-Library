@@ -14,6 +14,7 @@ Network & Infrastructure OSINT focuses on discovering, indexing, and analyzing i
 | Domain Digger         | [Find out more](../osint-tools/domain-digger.md)         |
 | Tiny Scan             | [Find out more](../osint-tools/tiny-scan.md)             |
 | Host.io               | [Find out more](../osint-tools/host.io.md)               |
+| NetAPI                | [Find out more](../osint-tools/netapi.md)                |
 | Dorky                 | [Find out more](../osint-tools/dorky.md)                 |
 | XResolver             | [Find out more](../osint-tools/xresolver.md)             |
 | Central Ops           | [Find out more](../osint-tools/central-ops.md)           |
