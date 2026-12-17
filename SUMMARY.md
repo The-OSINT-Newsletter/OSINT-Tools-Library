@@ -344,6 +344,7 @@
   * [NAMINT](osint-tools/namint.md)
   * [Your social media fingerprint](osint-tools/your-social-media-fingerprint.md)
   * [DNS Dumpster](osint-tools/dns-dumpster.md)
+  * [NetAPI](osint-tools/netapi.md)
   * [Telemetry](osint-tools/telemetry.md)
   * [Subreddit Stats](osint-tools/subreddit-stats.md)
   * [Domain Digger](osint-tools/domain-digger.md)
