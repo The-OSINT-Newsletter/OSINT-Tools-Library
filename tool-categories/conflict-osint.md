@@ -25,4 +25,5 @@ Conflict OSINT focuses on discovering, verifying, and analysing information rela
 | UCDP                            | [Find out more](../osint-tools/ucdp.md)                            |
 | ARGUS                           | [Find out more](../osint-tools/argus.md)                           |
 | OSINT Swarm                     | [Find out more](../osint-tools/osint-swarm.md)                     |
-| GlobeWake                       | [Find out more](../osint-tools/globewake.md)                       |
+| GlobeWake                       | [Find out more](../osint-tools/globewake.md)                           |
+| GroundTruth OSINT               | [Find out more](../osint-tools/groundtruth-osint.md)                  |
