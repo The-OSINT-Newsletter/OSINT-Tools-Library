@@ -35,9 +35,11 @@ Data is available through a REST API, bulk lookups and downloadable databases, s
 
 <img src="../.gitbook/assets/Pasted image 2026-11-16 10.25.41.png" alt="" height="479" width="566">
 
-**3. For repeated or bulk lookups, sign up for a free account, copy your API key and call the API, e.g.** [**https://api.ipgeolocation.io/v3/ipgeo?apiKey=YOUR\_KEY\&ip=8.8.8.8**](https://api.ipgeolocation.io/v3/ipgeo?apiKey=YOUR_KEY\&ip=8.8.8.8)<br>
+**3. To look up one IP at a time, sign up for a free account, copy your API key and call the API, e.g.** [**https://api.ipgeolocation.io/v3/ipgeo?apiKey=YOUR\_KEY\&ip=8.8.8.8**](https://api.ipgeolocation.io/v3/ipgeo?apiKey=YOUR_KEY\&ip=8.8.8.8)<br>
 
 **4. Use the ASN details and abuse contact to identify the network operator, and (on paid plans) the security fields to check for VPN, proxy or Tor use.**
+
+Run the [IPGeolocation.io MCP server](https://ipgeolocation.io/integrations/ipgeolocation-io-mcp) locally or connect to the hosted service. Give your MCP client the IP from a login alert and ask, “Show me its country and ASN.” On a paid plan, you can also check for VPN, proxy, Tor, bot, hosting and spam signals, look up company details and find the network’s abuse contact.
 
 API docs: [https://ipgeolocation.io/documentation/ip-location-api.html](https://ipgeolocation.io/documentation/ip-location-api.html)&#x20;
 
@@ -47,7 +49,7 @@ API docs: [https://ipgeolocation.io/documentation/ip-location-api.html](https://
 * [x] Partially Free
 * [ ] Paid
 
-1,000 API requests/day free. VPN/proxy detection and higher volumes are paid.
+Free accounts get 1,000 API credits a day. Security data, bulk lookups and higher volumes require a paid plan.
 
 ## Data Processing
 
@@ -80,7 +82,7 @@ IPgeolocation.io is useful for:&#x20;
 | IPv4 and IPv6 lookup: country, region, city, coordinates, ISP, organisation, ASN, timezone and currency. | IP geolocation is approximate: city-level results can be off, and mobile, satellite and carrier-grade NAT IPs are harder to place. |
 | VPN, proxy, Tor and bot detection with threat scoring (paid).                                            | An IP's location is where the network routes from, not necessarily where a person is.                                              |
 | ASN lookup with abuse contacts.                                                                          | VPN/proxy/Tor detection is only on paid plans in the API.                                                                          |
-| Timezone, astronomy and user-agent parsing APIs.                                                         | The free plan is capped at 1,000 requests a day. Databases and higher volumes are paid.                                            |
+| Timezone, astronomy and user-agent parsing APIs.                                                         | The free plan is capped at 1,000 API credits a day. Databases and higher volumes are paid.                                            |
 | Bulk IP lookup.                                                                                          | IP assignments change over time, so results reflect current data, not where an IP was on a past date.                              |
 | Downloadable IP geolocation and security databases for offline use.                                      | <p><br></p>                                                                                                                        |
 | Responses in 13 languages; 13 official SDKs.                                                             | <p><br></p>                                                                                                                        |
