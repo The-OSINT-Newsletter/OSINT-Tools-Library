@@ -120,6 +120,7 @@
   * [Fake Name Generator](osint-tools/fake-name-generator.md)
   * [WorldEye](osint-tools/worldeye.md)
   * [HeyUtils EXIF Viewer and Remover](osint-tools/heyutils-exif-viewer-and-remover.md)
+  * [Exifza](osint-tools/exifza.md)
   * [Reverse Image Search Anywhere](osint-tools/reverse-image-search-anywhere.md)
   * [Twitee](osint-tools/twitee.md)
   * [ScreenshotChecker](osint-tools/screenshotchecker.md)
