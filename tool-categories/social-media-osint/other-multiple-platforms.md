@@ -22,3 +22,4 @@
 | Discord Bee            | [Find out more](../../osint-tools/discord-bee.md)            |
 | OSINT Swarm            | [Find out more](../../osint-tools/osint-swarm.md)            |
 
+| Beeko TikTok OSINT Tools | [Find out more](../../osint-tools/beeko-tiktok-osint.md) |
