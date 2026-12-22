@@ -40,4 +40,4 @@ Image & Video Analysis OSINT focuses on examining photos and videos to uncover d
 | Geoseer                             | [Find out more](../../osint-tools/geoseer.md)                             |
 | C2PA Checker                        | [Find out more](../../osint-tools/c2pa-checker.md)                        |
 | LocateLens                          | [Find out more](../../osint-tools/locatelens.md)                          |
-
+| Exifza | [Find out more](../../osint-tools/exifza.md) |
