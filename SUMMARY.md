@@ -445,4 +445,5 @@
   * [Shodan](osint-tools/shodan.md)
   * [Dune](osint-tools/dune.md)
   * [Filmot](osint-tools/filmot.md)
+  * [BulkPhoneValidator](osint-tools/bulkphonevalidator.md)
 * [Submission Guide](submission-guide.md)
