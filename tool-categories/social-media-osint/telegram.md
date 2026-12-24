@@ -11,4 +11,5 @@
 | VIEW                     | [Find out more](../../osint-tools/view.md)                     |
 | TK Metrics               | [Find out more](../../osint-tools/tk-metrics.md)               |
 | Radar                    | [Find out more](../../osint-tools/radar.md)                    |
+| ChatCrawler              | [Find out more](../../osint-tools/chatcrawler.md)              |
 
