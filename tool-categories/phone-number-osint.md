@@ -17,3 +17,4 @@ Phone number OSINT focuses on investigating telephone numbers to uncover associa
 | Indica                        | [Find out more](../osint-tools/indicia.md)                       |
 | Phone Validator               | [Find out more](../osint-tools/phone-validator.md)               |
 | Revealer.US Username Lookup   | [Find out more](../osint-tools/revealer.us-username-lookup.md)   |
+| BulkPhoneValidator            | [Find out more](../osint-tools/bulkphonevalidator.md)            |
