@@ -445,4 +445,5 @@
   * [Shodan](osint-tools/shodan.md)
   * [Dune](osint-tools/dune.md)
   * [Filmot](osint-tools/filmot.md)
+  * [ChatCrawler](osint-tools/chatcrawler.md)
 * [Submission Guide](submission-guide.md)
