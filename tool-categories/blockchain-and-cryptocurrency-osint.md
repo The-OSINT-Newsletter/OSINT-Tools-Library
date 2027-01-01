@@ -11,6 +11,7 @@ Blockchain Intelligence & Cryptocurrency OSINT focuses on analyzing public block
 | Bitcoin Whoswho                | [Find out more](../osint-tools/bitcoin-whoswho.md)                |
 | Bitcoin Talk                   | [Find out more](../osint-tools/bitcoin-talk.md)                   |
 | Bitbo                          | [Find out more](../osint-tools/bitbo.md)                          |
+| Open Blockchain AML            | [Find out more](../osint-tools/open-blockchain-aml.md)            |
 | Public AML                     | [Find out more](../osint-tools/public-aml.md)                     |
 | Crypto Licensing Jurisdictions | [Find out more](../osint-tools/crypto-licensing-jurisdictions.md) |
 | FreezeRadar                    | [Find out more](../osint-tools/freezeradar.md)                    |
