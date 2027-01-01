@@ -36,6 +36,7 @@
   * [Public Media OSINT](tool-categories/public-media-osint.md)
 * [OSINT Tools](osint-tools/README.md)
   * [Tool Template](osint-tools/tool-template.md)
+  * [Deleted Tweets Finder](osint-tools/deleted-tweets-finder.md)
   * [OSINT Swarm](osint-tools/osint-swarm.md)
   * [GlobeWake](osint-tools/globewake.md)
   * [LocateLens](osint-tools/locatelens.md)
