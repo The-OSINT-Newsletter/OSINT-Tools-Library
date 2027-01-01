@@ -10,3 +10,4 @@
 | Twitee                   | [Find out more](../../osint-tools/twitee.md)                   |
 | twtData X Trends Archive | [Find out more](../../osint-tools/twtdata-x-trends-archive.md) |
 | Tweet Lens               | [Find out more](../../osint-tools/tweet-lens.md)               |
+| Deleted Tweets Finder    | [Find out more](../../osint-tools/deleted-tweets-finder.md)    |
